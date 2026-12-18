@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3b78">
+  <title>MR RKSRIDER | Ride Your Dream</title>
+  <style>
+    :root{--navy:#08264d;--blue:#1264c5;--sky:#eaf4ff;--white:#fff;--ink:#10233d}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7fbff;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .nav{position:sticky;top:0;z-index:5;background:rgba(8,38,77,.96);color:white;padding:14px 6%;display:flex;justify-content:space-between;align-items:center;gap:18px}
+    .brand{font-weight:900;letter-spacing:1.5px}.navlinks{display:flex;gap:20px;font-size:.92rem}
+    .hero{min-height:76vh;display:grid;place-items:center;text-align:center;color:white;padding:70px 6%;background:linear-gradient(130deg,rgba(4,24,52,.94),rgba(13,89,171,.75)),url('hero-bike.jpg') center/cover}
+    .eyebrow{letter-spacing:4px;text-transform:uppercase;color:#a9d3ff;font-size:.78rem;font-weight:bold}
+    h1{font-size:clamp(2.6rem,8vw,5.5rem);line-height:1.02;margin:16px 0}
+    .hero p{font-size:clamp(1rem,2.5vw,1.25rem);max-width:650px;margin:0 auto 26px;color:#e5f2ff}
+    .btn{display:inline-block;background:white;color:var(--navy);padding:12px 22px;border-radius:30px;font-weight:800;margin:5px}
+    .btn.outline{background:transparent;color:white;border:1px solid white}
+    section{padding:70px 7%;max-width:1150px;margin:auto}
+    .section-label{color:var(--blue);font-weight:800;letter-spacing:3px;font-size:.75rem;text-transform:uppercase}
+    h2{font-size:clamp(2rem,5vw,3rem);color:var(--navy);margin:8px 0 18px;line-height:1.1}
+    .intro{max-width:700px;color:#50627a}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:center}
+    .photo{width:100%;min-height:270px;object-fit:cover;border-radius:20px;background:linear-gradient(135deg,#dcecff,#9fcaff);display:block}
+    .placeholder{display:grid;place-items:center;text-align:center;padding:24px;color:#174b86;font-weight:bold;border:2px dashed #8bb8e8}
+    .card{background:white;border:1px solid #dceaff;border-radius:20px;padding:24px;box-shadow:0 12px 35px rgba(16,65,120,.07)}
+    .bike{background:var(--sky);border-radius:26px;padding:28px}
+    .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+    .tile{background:white;border-radius:16px;padding:25px 18px;text-align:center;border:1px solid #dceaff}
+    .tile strong{display:block;color:var(--blue);font-size:1.1rem}
+    .social{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+    .social a{background:var(--navy);color:white;padding:11px 18px;border-radius:25px;font-weight:bold}
+    footer{background:var(--navy);color:#dcecff;text-align:center;padding:28px 6%}
+    @media(max-width:700px){.nav{align-items:flex-start;flex-direction:column}.navlinks{gap:13px;flex-wrap:wrap}.grid{grid-template-columns:1fr}.tiles{grid-template-columns:1fr}.hero{min-height:68vh}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="#home">MR RKSRIDER</a>
+    <div class="navlinks">
+      <a href="#story">My Story</a><a href="#bike">My Bike</a><a href="#gallery">Gallery</a><a href="#connect">Connect</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div>
+      <div class="eyebrow">Official Riding Website</div>
+      <h1>MR RKSRIDER</h1>
+      <p>Two wheels. One passion. Endless roads.<br>Welcome to my riding world.</p>
+      <a class="btn" href="#story">Discover My Story</a>
+      <a class="btn outline" href="#connect">Follow the Journey</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="story">
+      <div class="grid">
+        <div>
+          <div class="section-label">The rider behind the helmet</div>
+          <h2>My Story</h2>
+          <p class="intro">Welcome to MR RKSRIDER! This is my space to share my love for motorcycles, road trips, riding videos and the memories made along the way. Every ride has a story — and this is where I share mine.</p>
+          <p>From everyday rides to new roads and new experiences, follow along as the journey continues.</p>
+        </div>
+        <div>
+          <!-- Replace rider-photo.jpg with your own photo file -->
+          <img class="photo" src="rider-photo.jpg" alt="MR RKSRIDER rider photo"
+               onerror="this.outerHTML='<div class=&quot;photo placeholder&quot;>ADD YOUR PHOTO HERE<br><small>Name your photo rider-photo.jpg</small></div>'">
+        </div>
+      </div>
+    </section>
+
+    <section id="bike" class="bike">
+      <div class="grid">
+        <div>
+          <div class="section-label">My riding partner</div>
+          <h2>Bajaj Pulsar NS200</h2>
+          <p class="intro">The machine that is part of my journey. Here I'll share bike photos, ride updates, maintenance stories and memorable routes.</p>
+        </div>
+        <div>
+          <!-- Replace bike-photo.jpg with your own bike photo file -->
+          <img class="photo" src="bike-photo.jpg" alt="MR RKSRIDER Bajaj Pulsar NS200"
+               onerror="this.outerHTML='<div class=&quot;photo placeholder&quot;>ADD YOUR BIKE PHOTO HERE<br><small>Name your photo bike-photo.jpg</small></div>'">
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="section-label">Moments on the road</div>
+      <h2>Ride Gallery</h2>
+      <p class="intro">Add your favourite riding photos and video links here. Replace these sample panels with your own pictures.</p>
+      <div class="tiles">
+        <div class="tile">🏍️<strong>Bike Life</strong>Daily rides & bike moments</div>
+        <div class="tile">🛣️<strong>Road Trips</strong>New places & open roads</div>
+        <div class="tile">🎥<strong>Moto Vlogs</strong>Videos from the journey</div>
+      </div>
+    </section>
+
+    <section id="connect">
+      <div class="card">
+        <div class="section-label">Stay connected</div>
+        <h2>Follow My Journey</h2>
+        <p class="intro">Add your real social media profile links to the buttons below before publishing.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 MR RKSRIDER · Ride Your Dream</footer>
+</body>
+</html>
